@@ -46,7 +46,7 @@ sudo snap install go --classic
 Then VS Code's extensions, the same on every system:
 
 ```bash
-code --install-extension debugt-labs.debugt-extension
+code --install-extension debugt-labs.debugt
 code --install-extension ms-python.python
 code --install-extension vscjava.vscode-java-pack
 code --install-extension golang.go
@@ -55,7 +55,7 @@ code --install-extension ms-azuretools.vscode-docker
 
 | Extension | For |
 |---|---|
-| [Debugt](https://marketplace.visualstudio.com/items?itemName=debugt-labs.debugt-extension) | Debugt itself |
+| [Debugt](https://marketplace.visualstudio.com/items?itemName=debugt-labs.debugt) | Debugt itself |
 | Python (`ms-python.python`), with its debugger | `payment` |
 | Extension Pack for Java (`vscjava.vscode-java-pack`): Java's language support and debugger | `shipping` |
 | Go (`golang.go`) | `catalogue-go` |
